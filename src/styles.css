@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: 15 44 101; /* hsl equivalent fallback not used; keeping hex in theme */
+  }
+  html { scroll-behavior: smooth; }
+  body { @apply text-slate-800 bg-slate-50; }
+  .dark body { @apply text-slate-100 bg-slate-900; }
+}
+
+@layer components {
+  .btn-primary { @apply bg-primary text-white px-4 py-2 rounded-lg hover:opacity-90; }
+
+  /* animation helper classes used by animate.directive */
+  .translate-y-3 { transform: translateY(0.75rem); }
+  .translate-y-0 { transform: translateY(0); }
+  .opacity-0 { opacity: 0; }
+  .opacity-100 { opacity: 1; }
+}

@@ -1,0 +1,14 @@
+<div [attr.dir]="trans.isRtl() ? 'rtl' : 'ltr'" class="min-h-screen flex flex-col bg-slate-50" [class.dark]="theme.isDark()">
+  <!-- Header hidden on /admin -->
+  <app-header *ngIf="!isAdmin()"></app-header>
+
+  <main class="flex-1">
+    <router-outlet></router-outlet>
+  </main>
+
+  <!-- Floating WhatsApp always visible -->
+  <app-whatsapp></app-whatsapp>
+
+  <!-- Global Cart Drawer -->
+  <app-cart-drawer></app-cart-drawer>
+</div>

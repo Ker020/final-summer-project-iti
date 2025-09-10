@@ -1,0 +1,2 @@
+- Update menu.ts: Remove "Take order" button, modify addToCart to open cart after adding
+- Update home.ts: Inject CartUiService, modify addToCart to open cart after adding
