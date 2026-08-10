@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "final-summer-project-iti",
+  "compatibility_date": "2026-08-10",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "assets": {
+    "directory": "./dist/fusion-angular-tailwind-starter/browser",
+    "not_found_handling": "single-page-application"
+  }
+}
